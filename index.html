@@ -11,16 +11,19 @@
   <!-- Open Graph — preview ao compartilhar no WhatsApp / LinkedIn -->
   <meta property="og:type"        content="website" />
   <meta property="og:title"       content="Terreno à Venda em Valença RJ — 10.000 m² · Chácara Recanto do Padre Tomás" />
-  <meta property="og:description" content="10.000 m² documentados em Cambota, Valença/RJ. ZR3 · CA 1,5 · ~R$35M VGV · Solar · Telecom · Agro. 140 km do Rio de Janeiro. Negociação direta." />
+  <meta property="og:description" content="10.000 m² documentados em Cambota, Valença/RJ. ZR3 · CA 1,5 · VGV R$32–35M · Solar · Telecom · Agro. 140 km do Rio de Janeiro. Negociação direta." />
   <meta property="og:url"         content="https://www.terrenovalenca.com.br/" />
   <meta property="og:locale"      content="pt_BR" />
-  <meta name="twitter:card"       content="summary" />
+  <meta name="twitter:card"       content="summary_large_image" />
   <meta name="twitter:title"      content="Terreno à Venda em Valença RJ — 10.000 m²" />
   <meta name="twitter:description" content="Chácara Recanto do Padre Tomás — 10.000 m² em Cambota, Valença/RJ. ZR3 · CA 1,5 · Documentação em dia." />
-  <meta property="og:image"       content="https://www.terrenovalenca.com.br/hero.jpeg" />
+  <meta property="og:image"       content="https://www.terrenovalenca.com.br/og.jpg" />
+  <meta property="og:image:type"  content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
-  <meta property="og:image:alt"   content="Vista aérea do terreno Chácara Recanto do Padre Tomás — 10.000 m² em Valença/RJ" />
-  <meta name="twitter:image"      content="https://www.terrenovalenca.com.br/hero.jpeg" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"   content="Sede, piscina e gramado da Chácara Recanto do Padre Tomás — terreno de 10.000 m² em Cambota, Valença/RJ" />
+  <meta name="twitter:image"      content="https://www.terrenovalenca.com.br/og.jpg" />
+  <meta name="twitter:image:alt"  content="Sede, piscina e gramado da Chácara Recanto do Padre Tomás — terreno de 10.000 m² em Cambota, Valença/RJ" />
   <meta name="robots"             content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 
   <!-- Schema.org JSON-LD -->
@@ -143,7 +146,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%231A1A18'/><text y='72' x='50' text-anchor='middle' font-size='60' fill='%23C8A96E'>T</text></svg>" />
 
   <!-- Preload hero image for LCP (Core Web Vitals) -->
-  <link rel="preload" as="image" href="hero.jpeg" fetchpriority="high" />
+  <link rel="preload" as="image" href="hero.webp" type="image/webp" fetchpriority="high" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -171,6 +174,7 @@
     html { scroll-behavior:smooth; }
     body { background:var(--bg); color:var(--white); font-family:var(--font-b); font-size:16px; line-height:1.72; -webkit-font-smoothing:antialiased; }
     img  { display:block; max-width:100%; height:auto; }
+    picture { display:contents; }
     a    { color:var(--gold); text-decoration:none; }
 
     .wrap   { max-width:var(--max-w); margin:0 auto; padding:0 24px; }
@@ -255,6 +259,8 @@
       content:''; position:absolute; inset:0;
       background: linear-gradient(130deg,rgba(16,16,14,.82) 0%,rgba(16,16,14,.55) 100%),
                   url('hero.jpeg') center/cover no-repeat;
+      background: linear-gradient(130deg,rgba(16,16,14,.82) 0%,rgba(16,16,14,.55) 100%),
+                  image-set(url('hero.webp') type('image/webp'), url('hero.jpeg') type('image/jpeg')) center/cover no-repeat;
       z-index:0;
     }
     .hero__inner { position:relative; z-index:1; max-width:680px; }
@@ -709,8 +715,8 @@
           <div class="stat-lbl">do Rio de Janeiro</div>
         </div>
         <div>
-          <div class="stat-val">R$32–35M</div>
-          <div class="stat-lbl">VGV estimado</div>
+          <div class="stat-val">Doc. em dia</div>
+          <div class="stat-lbl">Negociação direta</div>
         </div>
       </div>
 
@@ -780,12 +786,12 @@
 
       <div class="fi" style="transition-delay:.12s">
         <div class="photo-grid">
-          <div class="photo-grid__main"><img src="sede.jpeg" alt="Sede da Chácara Recanto do Padre Tomás — terreno à venda em Valença RJ" width="600" height="480" loading="lazy" /></div>
-          <div class="photo-grid__b"><img src="campo.jpeg" alt="Campo em grama do terreno em Cambota, Valença/RJ — 10.000 m²" width="300" height="237" loading="lazy" /></div>
-          <div class="photo-grid__c"><img src="interior.jpeg" alt="Interior da sede — chácara à venda em Valença Rio de Janeiro" width="300" height="237" loading="lazy" /></div>
+          <div class="photo-grid__main"><picture><source srcset="sede.webp" type="image/webp"><img src="sede.jpeg" alt="Sede da Chácara Recanto do Padre Tomás — terreno à venda em Valença RJ" width="600" height="480" loading="lazy" /></picture></div>
+          <div class="photo-grid__b"><picture><source srcset="campo.webp" type="image/webp"><img src="campo.jpeg" alt="Campo em grama do terreno em Cambota, Valença/RJ — 10.000 m²" width="300" height="237" loading="lazy" /></picture></div>
+          <div class="photo-grid__c"><picture><source srcset="interior.webp" type="image/webp"><img src="interior.jpeg" alt="Interior da sede — chácara à venda em Valença Rio de Janeiro" width="300" height="237" loading="lazy" /></picture></div>
         </div>
         <figure style="margin:8px 0 0; border-radius:var(--radius); overflow:hidden;">
-          <img src="parnoramica.jpeg" alt="Vista panorâmica do terreno de 10.000 m² em Valença RJ — Chácara Recanto do Padre Tomás, Cambota" width="900" height="400" loading="lazy" style="width:100%;height:220px;object-fit:cover;display:block;" />
+          <picture><source srcset="parnoramica.webp" type="image/webp"><img src="parnoramica.jpeg" alt="Vista panorâmica do terreno de 10.000 m² em Valença RJ — Chácara Recanto do Padre Tomás, Cambota" width="900" height="400" loading="lazy" style="width:100%;height:220px;object-fit:cover;display:block;" /></picture>
           <figcaption style="font-size:.72rem;color:var(--muted);padding:6px 2px;">Vista panorâmica — Cambota, Valença/RJ</figcaption>
         </figure>
       </div>
@@ -793,11 +799,11 @@
     </div>
 
     <div class="gallery fi" id="galeria" aria-label="Galeria de fotos">
-      <button type="button" data-i="0"><img src="hero.jpeg" alt="Vista do terreno de 10.000 m² em Cambota, Valença/RJ" loading="lazy" width="300" height="225"></button>
-      <button type="button" data-i="1"><img src="sede.jpeg" alt="Sede da Chácara Recanto do Padre Tomás, Valença/RJ" loading="lazy" width="300" height="225"></button>
-      <button type="button" data-i="2"><img src="parnoramica.jpeg" alt="Vista panorâmica da área, bairro Cambota, Valença/RJ" loading="lazy" width="300" height="225"></button>
-      <button type="button" data-i="3"><img src="campo.jpeg" alt="Campo em grama da chácara em Valença/RJ" loading="lazy" width="300" height="225"></button>
-      <button type="button" data-i="4"><img src="interior.jpeg" alt="Interior da sede da chácara à venda em Valença/RJ" loading="lazy" width="300" height="225"></button>
+      <button type="button" data-i="0"><picture><source srcset="hero.webp" type="image/webp"><img src="hero.jpeg" alt="Vista do terreno de 10.000 m² em Cambota, Valença/RJ" loading="lazy" width="300" height="225"></picture></button>
+      <button type="button" data-i="1"><picture><source srcset="sede.webp" type="image/webp"><img src="sede.jpeg" alt="Sede da Chácara Recanto do Padre Tomás, Valença/RJ" loading="lazy" width="300" height="225"></picture></button>
+      <button type="button" data-i="2"><picture><source srcset="parnoramica.webp" type="image/webp"><img src="parnoramica.jpeg" alt="Vista panorâmica da área, bairro Cambota, Valença/RJ" loading="lazy" width="300" height="225"></picture></button>
+      <button type="button" data-i="3"><picture><source srcset="campo.webp" type="image/webp"><img src="campo.jpeg" alt="Campo em grama da chácara em Valença/RJ" loading="lazy" width="300" height="225"></picture></button>
+      <button type="button" data-i="4"><picture><source srcset="interior.webp" type="image/webp"><img src="interior.jpeg" alt="Interior da sede da chácara à venda em Valença/RJ" loading="lazy" width="300" height="225"></picture></button>
     </div>
   </div>
 </section>
@@ -1566,6 +1572,28 @@
 
 
 <script>
+/* ── Vercel Web Analytics: fila de eventos (sem dados pessoais) ── */
+window.va = window.va || function(){ (window.vaq = window.vaq || []).push(arguments); };
+function track(name, data) { try { window.va('event', data ? { name: name, data: data } : { name: name }); } catch (err) {} }
+function origemDe(el) {
+  if (el.closest('.wa-float')) return 'float';
+  if (el.closest('.m-bar')) return 'barra-mobile';
+  if (el.closest('footer')) return 'footer';
+  if (el.closest('#nav, #nav-mobile')) return 'nav';
+  if (el.closest('#formulario')) return 'form-contact';
+  if (el.closest('.hero')) return 'hero';
+  const s = el.closest('section[id]');
+  return s ? s.id : 'outro';
+}
+document.addEventListener('click', function(e) {
+  const a = e.target.closest && e.target.closest('a[href]');
+  if (!a) return;
+  const href = a.getAttribute('href') || '';
+  if (a.id === 'share-wa') { track('share_click', { origem: 'share' }); return; }
+  if (href.indexOf('wa.me') !== -1) { track('whatsapp_click', { origem: origemDe(a) }); return; }
+  if (href.slice(-11) === '#formulario') track('cta_click', { origem: origemDe(a) });
+}, true);
+
 /* ── Menu mobile ── */
 function closeMenu() {
   document.getElementById('nav-mobile').classList.remove('open');
@@ -1689,7 +1717,7 @@ calcLot();
   const btns = [...document.querySelectorAll('#galeria button')];
   const lb = document.getElementById('lb'), img = document.getElementById('lb-img'), cap = document.getElementById('lb-cap');
   let i = 0;
-  function show(k){ i = (k + btns.length) % btns.length; const im = btns[i].querySelector('img'); img.src = im.src; img.alt = im.alt; cap.textContent = im.alt; lb.classList.add('open'); }
+  function show(k){ i = (k + btns.length) % btns.length; const im = btns[i].querySelector('img'); img.src = im.currentSrc || im.src; img.alt = im.alt; cap.textContent = im.alt; lb.classList.add('open'); }
   btns.forEach((b,k)=> b.addEventListener('click', ()=> show(k)));
   document.getElementById('lb-close').onclick = ()=> lb.classList.remove('open');
   document.getElementById('lb-prev').onclick = ()=> show(i-1);
@@ -1715,6 +1743,7 @@ document.getElementById('cform').addEventListener('submit', function(e) {
     err.style.display = 'block'; return;
   }
   err.style.display = 'none';
+  track('form_submit', { interesse: interesse });
 
   const texto = encodeURIComponent(
     'Olá! Vi o terreno em Valença/RJ e tenho interesse.\n\n' +
